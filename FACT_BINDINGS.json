@@ -1,0 +1,65 @@
+{
+  "subject": "not create extra website pages beyond this set",
+  "bindings": [
+    {
+      "factId": "F001",
+      "claim": "Insufficient verified facts; section is generated in cautious factual mode.",
+      "confidence": "low",
+      "sourceUrl": "https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/index.html",
+      "sourcePriority": "official",
+      "sourceFreshness": "unknown",
+      "targetSectionId": "hero",
+      "targetSectionTitle": "Hero sekce s jasnou hodnotovou nabídkou",
+      "pagePath": "index.html",
+      "timeSensitive": false
+    },
+    {
+      "factId": "F002",
+      "claim": "Insufficient verified facts; section is generated in cautious factual mode.",
+      "confidence": "low",
+      "sourceUrl": "https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/index.html",
+      "sourcePriority": "official",
+      "sourceFreshness": "unknown",
+      "targetSectionId": "features",
+      "targetSectionTitle": "4 klíčové funkce",
+      "pagePath": "index.html",
+      "timeSensitive": false
+    },
+    {
+      "factId": "F003",
+      "claim": "Insufficient verified facts; section is generated in cautious factual mode.",
+      "confidence": "low",
+      "sourceUrl": "https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/index.html",
+      "sourcePriority": "official",
+      "sourceFreshness": "unknown",
+      "targetSectionId": "how-it-works",
+      "targetSectionTitle": "Jak to funguje - 4 kroky",
+      "pagePath": "index.html",
+      "timeSensitive": false
+    },
+    {
+      "factId": "F004",
+      "claim": "Insufficient verified facts; section is generated in cautious factual mode.",
+      "confidence": "low",
+      "sourceUrl": "https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/index.html",
+      "sourcePriority": "official",
+      "sourceFreshness": "unknown",
+      "targetSectionId": "faq",
+      "targetSectionTitle": "Časté dotazy",
+      "pagePath": "faq.html",
+      "timeSensitive": false
+    },
+    {
+      "factId": "F005",
+      "claim": "Insufficient verified facts; section is generated in cautious factual mode.",
+      "confidence": "low",
+      "sourceUrl": "https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/index.html",
+      "sourcePriority": "official",
+      "sourceFreshness": "unknown",
+      "targetSectionId": "contact",
+      "targetSectionTitle": "Kontakt s newsletter přihláškou",
+      "pagePath": "index.html",
+      "timeSensitive": false
+    }
+  ]
+}

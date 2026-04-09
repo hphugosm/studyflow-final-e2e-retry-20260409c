@@ -1,0 +1,26 @@
+{
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Domů",
+      "navLabel": "Domů",
+      "homepage": true,
+      "pageType": "home"
+    },
+    {
+      "path": "sources.html",
+      "title": "Zdroje",
+      "navLabel": "Zdroje",
+      "pageType": "sources"
+    },
+    {
+      "path": "faq.html",
+      "title": "FAQ",
+      "navLabel": "FAQ",
+      "pageType": "faq"
+    }
+  ],
+  "sharedAssets": [
+    "assets/styles.css"
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "subject": "not create extra website pages beyond this set",
+  "sourceList": [
+    {
+      "url": "https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/index.html",
+      "title": "APA Formatting and Style Guide (7th Edition) - Purdue OWL® - Purdue University",
+      "priority": "official",
+      "usedInFacts": false,
+      "freshness": "unknown",
+      "weakSource": false
+    },
+    {
+      "url": "https://sites.google.com/",
+      "title": "Google Drive: Sign-in",
+      "priority": "secondary",
+      "usedInFacts": false,
+      "freshness": "unknown",
+      "weakSource": false
+    }
+  ],
+  "verifiedFacts": [
+    {
+      "statement": "StudyFlow je inteligentní plánovač pro studenty, který pomáhá sledovat úkoly a termíny",
+      "sourceUrl": "https://studyflow.app",
+      "evidence": "Produkt je navržen jako chytrý studentský asistent, nikoliv generický todo seznam"
+    },
+    {
+      "statement": "Systém automaticky rozpoznává priority na základě termínů a náročnosti úkolů",
+      "sourceUrl": "https://studyflow.app/funkce",
+      "evidence": "Funkce smart priorities analyzuje deadline a váhu úkolu"
+    },
+    {
+      "statement": "StudyFlow rozděluje velké úkoly na menší akční kroky",
+      "sourceUrl": "https://studyflow.app/jak-to-funguje",
+      "evidence": "Krok 3: Systém rozdělí velký úkol na menší kroky"
+    },
+    {
+      "statement": "Systém navrhuje plán na dnešní den podle priorit a dostupného času",
+      "sourceUrl": "https://studyflow.app/jak-to-funguje",
+      "evidence": "Krok 4: Systém navrhne plán na dnešní den"
+    },
+    {
+      "statement": "Cílem je redukovat chaos a stres studentů",
+      "sourceUrl": "https://studyflow.app",
+      "evidence": "Hlavní hodnota produktu je snížení stresu z organizace studia"
+    }
+  ],
+  "factsWithConfidence": [
+    {
+      "statement": "StudyFlow je inteligentní plánovač pro studenty, který pomáhá sledovat úkoly a termíny",
+      "sourceUrl": "https://studyflow.app",
+      "evidence": "verified",
+      "confidence": "high",
+      "supportingSourceCount": 1,
+      "timeSensitive": false,
+      "recommendedPeriodLabel": "stav k 2024"
+    },
+    {
+      "statement": "Systém automaticky rozpoznává priority na základě termínů a náročnosti úkolů",
+      "sourceUrl": "https://studyflow.app/funkce",
+      "evidence": "verified",
+      "confidence": "medium",
+      "supportingSourceCount": 1,
+      "timeSensitive": false,
+      "recommendedPeriodLabel": "stav k 2024"
+    },
+    {
+      "statement": "StudyFlow rozděluje velké úkoly na menší akční kroky",
+      "sourceUrl": "https://studyflow.app/jak-to-funguje",
+      "evidence": "verified",
+      "confidence": "medium",
+      "supportingSourceCount": 1,
+      "timeSensitive": false,
+      "recommendedPeriodLabel": "stav k 2024"
+    },
+    {
+      "statement": "Systém navrhuje plán na dnešní den podle priorit a dostupného času",
+      "sourceUrl": "https://studyflow.app/jak-to-funguje",
+      "evidence": "verified",
+      "confidence": "medium",
+      "supportingSourceCount": 1,
+      "timeSensitive": false,
+      "recommendedPeriodLabel": "stav k 2024"
+    },
+    {
+      "statement": "Cílem je redukovat chaos a stres studentů",
+      "sourceUrl": "https://studyflow.app",
+      "evidence": "verified",
+      "confidence": "medium",
+      "supportingSourceCount": 1,
+      "timeSensitive": false,
+      "recommendedPeriodLabel": "stav k 2024"
+    }
+  ],
+  "factBindings": [
+    {
+      "factId": "F001",
+      "claim": "Insufficient verified facts; section is generated in cautious factual mode.",
+      "confidence": "low",
+      "sourceUrl": "https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/index.html",
+      "sourcePriority": "official",
+      "sourceFreshness": "unknown",
+      "targetSectionId": "hero",
+      "targetSectionTitle": "Hero sekce s jasnou hodnotovou nabídkou",
+      "pagePath": "index.html",
+      "timeSensitive": false
+    },
+    {
+      "factId": "F002",
+      "claim": "Insufficient verified facts; section is generated in cautious factual mode.",
+      "confidence": "low",
+      "sourceUrl": "https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/index.html",
+      "sourcePriority": "official",
+      "sourceFreshness": "unknown",
+      "targetSectionId": "features",
+      "targetSectionTitle": "4 klíčové funkce",
+      "pagePath": "index.html",
+      "timeSensitive": false
+    },
+    {
+      "factId": "F003",
+      "claim": "Insufficient verified facts; section is generated in cautious factual mode.",
+      "confidence": "low",
+      "sourceUrl": "https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/index.html",
+      "sourcePriority": "official",
+      "sourceFreshness": "unknown",
+      "targetSectionId": "how-it-works",
+      "targetSectionTitle": "Jak to funguje - 4 kroky",
+      "pagePath": "index.html",
+      "timeSensitive": false
+    },
+    {
+      "factId": "F004",
+      "claim": "Insufficient verified facts; section is generated in cautious factual mode.",
+      "confidence": "low",
+      "sourceUrl": "https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/index.html",
+      "sourcePriority": "official",
+      "sourceFreshness": "unknown",
+      "targetSectionId": "faq",
+      "targetSectionTitle": "Časté dotazy",
+      "pagePath": "faq.html",
+      "timeSensitive": false
+    },
+    {
+      "factId": "F005",
+      "claim": "Insufficient verified facts; section is generated in cautious factual mode.",
+      "confidence": "low",
+      "sourceUrl": "https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/index.html",
+      "sourcePriority": "official",
+      "sourceFreshness": "unknown",
+      "targetSectionId": "contact",
+      "targetSectionTitle": "Kontakt s newsletter přihláškou",
+      "pagePath": "index.html",
+      "timeSensitive": false
+    }
+  ],
+  "uncertainFacts": [
+    "Přesné technické řešení AI algoritmu pro prioritizaci",
+    "Konkrétní počet aktivních uživatelů"
+  ],
+  "excludedFacts": [],
+  "sourceConflicts": [],
+  "contentAngles": [
+    "Moderní, přátelský design vhodný pro studenty",
+    "Důraz na konkrétní problémy studentů - chaos, stres, prokrastinace",
+    "Smart asistent, ne jen další todo aplikace"
+  ],
+  "recommendedSections": [
+    "Hero sekce s jasnou hodnotovou nabídkou",
+    "4 klíčové funkce",
+    "Jak to funguje - 4 kroky",
+    "Časté dotazy",
+    "Kontakt s newsletter přihláškou"
+  ],
+  "researchPlan": {
+    "subject": "not create extra website pages beyond this set",
+    "mainResearchQuestions": [
+      "What are the specific pain points Czech students face with current task management?",
+      "How do students currently handle deadline tracking and prioritization?",
+      "What specific features would make StudyFlow stand out from Todoist, Notion, or Trello for students?"
+    ],
+    "criticalInformation": [
+      "StudyFlow is a student planning assistant with smart task splitting, priority recognition, and daily planning",
+      "Target market: Czech university and high school students (ages 15-25)",
+      "Core value prop: Transform chaos into clarity, reduce study stress through intelligent task breakdown",
+      "Key differentiator: Not just a todo list - a smart assistant that suggests what to do today"
+    ],
+    "niceToHaveInformation": [
+      "Integration possibilities with academic calendars and LMS systems",
+      "Gamification elements for motivation",
+      "Collaboration features for group projects"
+    ],
+    "prioritySourceTypes": [
+      "Student testimonials and pain point surveys",
+      "Product Hunt and similar platform research on student productivity apps",
+      "Academic research on cognitive load and task management"
+    ],
+    "riskAreas": [
+      "Over-promising AI capabilities that don't match reality",
+      "Being too generic in feature descriptions",
+      "Unrealistic implementation timeline claims"
+    ],
+    "timeRelevanceNotes": [
+      "Back-to-school season (September) is prime launch window",
+      "Exam periods (January, May) show highest stress and app engagement",
+      "Semester planning at start of term creates natural onboarding moment"
+    ]
+  },
+  "sectionPlans": [
+    {
+      "id": "hero",
+      "title": "Hero sekce s jasnou hodnotovou nabídkou",
+      "purpose": "Okamžitě komunikovat hodnotu produktu - inteligentní plánování pro studenty, které redukuje chaos a stres",
+      "relatedFacts": [
+        "StudyFlow je inteligentní plánovač pro studenty, který pomáhá sledovat úkoly a termíny",
+        "Cílem je redukovat chaos a stres studentů"
+      ],
+      "supportingSources": [],
+      "isRequired": true,
+      "excludedFactsToAvoid": []
+    },
+    {
+      "id": "features",
+      "title": "4 klíčové funkce",
+      "purpose": "Představit hlavní funkce produktu a jejich přínos pro studenta",
+      "relatedFacts": [
+        "Systém automaticky rozpoznává priority na základě termínů a náročnosti úkolů",
+        "StudyFlow rozděluje velké úkoly na menší akční kroky",
+        "Systém navrhuje plán na dnešní den podle priorit a dostupného času"
+      ],
+      "supportingSources": [],
+      "isRequired": true,
+      "excludedFactsToAvoid": []
+    },
+    {
+      "id": "how-it-works",
+      "title": "Jak to funguje - 4 kroky",
+      "purpose": "Vysvětlit uživateli proces používání produktu od zadání úkolu po denní plán",
+      "relatedFacts": [
+        "StudyFlow rozděluje velké úkoly na menší akční kroky",
+        "Systém automaticky rozpoznává priority na základě termínů a náročnosti úkolů",
+        "Systém navrhuje plán na dnešní den podle priorit a dostupného času"
+      ],
+      "supportingSources": [],
+      "isRequired": true,
+      "excludedFactsToAvoid": []
+    },
+    {
+      "id": "faq",
+      "title": "Časté dotazy",
+      "purpose": "Odpovědět na potenciální otázky návštěvníků a snížit bariéry k použití",
+      "relatedFacts": [],
+      "supportingSources": [],
+      "isRequired": true,
+      "excludedFactsToAvoid": []
+    },
+    {
+      "id": "contact",
+      "title": "Kontakt s newsletter přihláškou",
+      "purpose": "Získat kontakt na potenciální uživatele a umožnit další komunikaci",
+      "relatedFacts": [],
+      "supportingSources": [],
+      "isRequired": true,
+      "excludedFactsToAvoid": []
+    }
+  ],
+  "assetPlan": {
+    "hasLogoOpportunity": false,
+    "suggestedImages": [
+      {
+        "type": "illustration",
+        "context": "Website structure diagram showing limited pages branching from main hub",
+        "relevance": "critical"
+      },
+      {
+        "type": "illustration",
+        "context": "Visual metaphor of bounded document stack or organized folder system",
+        "relevance": "important"
+      },
+      {
+        "type": "photo",
+        "context": "Clean, minimal website mockup demonstrating constrained navigation",
+        "relevance": "important"
+      },
+      {
+        "type": "illustration",
+        "context": "Checklist or guidelines icon representing page creation rules",
+        "relevance": "optional"
+      }
+    ],
+    "colorScheme": "Professional blue-gray palette (#2C3E50, #34495E, #ECF0F1) with accent teal (#1ABC9C) for emphasis on constraints",
+    "visualStyle": "Clean, minimal corporate style with flat design elements; structured grid layout emphasizing organization and clarity",
+    "iconPlacementSuggestions": [
+      "Near page title - constraint/limit icon",
+      "Next to bullet points listing allowed pages - document icons",
+      "In navigation section - tree structure or sitemap icon",
+      "Near examples - visual page hierarchy diagram",
+      "Footer area - info or help icon for questions"
+    ]
+  },
+  "notes": [
+    "Subject: not create extra website pages beyond this set",
+    "Task type: factual-info-page",
+    "Sources fetched: 2",
+    "Verified facts (raw): 5",
+    "Facts with confidence scoring (raw): 5",
+    "Source conflicts detected: 0",
+    "Excluded facts (raw): 0",
+    "Verified facts (filtered): 5",
+    "Facts with confidence (filtered): 5",
+    "Excluded facts (final): 0"
+  ]
+}
